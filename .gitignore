@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Generated tooling files and logs
+.expo/
+*.log
+
+# Operating-system artifacts
+.DS_Store
+
+# Preserved metadata from the project's previous repository
+civicsense/.git.previous/
